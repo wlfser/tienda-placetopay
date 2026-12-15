@@ -38,3 +38,20 @@ li{background:#fff;margin:.5rem 0;padding:1rem;border-radius:12px;list-style:non
 .pedido.APPROVED{background:#e3f4e8;border-color:#2e8b57}
 .pedido.PENDING{background:#fdf0cf;border-color:#e0a526}
 .pedido.REJECTED{background:#f9e0db;border-color:#b8432f}
+.insignia{background:#f2b33d;color:#2b1b12;border-radius:20px;padding:0 .5rem;font-size:.85rem}
+.titulo{font-size:2.6rem;max-width:none;margin:1.5rem 0}
+article form{margin:.4rem 0}
+article small{display:block;min-height:1.2rem;margin-top:.4rem}
+.centro{text-align:center;margin-top:2rem}
+.carrito{padding:0}
+.linea{display:grid;grid-template-columns:1fr auto auto auto;align-items:center;gap:1rem;border-left:12px solid var(--c)}
+.linea small{display:block;color:#6b5a4d}
+.linea form{margin:0}
+.contador{display:inline-flex;align-items:center;gap:.4rem}
+.contador button{width:2.6rem;padding:.5rem 0}
+.contador output{min-width:1.6rem;margin:0;font-size:1.2rem;text-align:center;color:inherit}
+.quitar{background:#f9e0db;color:#b8432f;padding:.5rem 1rem}
+.boton.claro{background:#fff}
+.resumen ul{padding:0}
+.resumen li{display:flex;justify-content:space-between}
+@media(max-width:640px){.linea{grid-template-columns:1fr auto}}
