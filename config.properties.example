@@ -1,0 +1,3 @@
+login=TU_LOGIN
+secretKey=TU_SECRETKEY
+url=https://checkout-test.placetopay.com/
