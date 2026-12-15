@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-15T20:45:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="webcheckout" name="WebCheckout">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Flujo de pago – WebCheckout" style="text;html=1;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#173D35;" parent="1" vertex="1">
+          <mxGeometry x="60" y="20" width="1400" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0" value="USUARIO FINAL" style="swimlane;html=1;horizontal=0;startSize=42;rounded=1;fillColor=#EAF3EF;swimlaneFillColor=#FFFFFF;strokeColor=#8AA39A;fontStyle=1;fontSize=15;align=center;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="60" y="100" width="450" height="800" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" value="COMERCIO / TIENDA" style="swimlane;html=1;horizontal=0;startSize=42;rounded=1;fillColor=#EAF0FA;swimlaneFillColor=#FFFFFF;strokeColor=#8AA39A;fontStyle=1;fontSize=15;align=center;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="570" y="100" width="450" height="800" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" value="PLACETOPAY" style="swimlane;html=1;horizontal=0;startSize=42;rounded=1;fillColor=#FFF3DE;swimlaneFillColor=#FFFFFF;strokeColor=#8AA39A;fontStyle=1;fontSize=15;align=center;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="1080" y="100" width="450" height="800" as="geometry" />
+        </mxCell>
+        <mxCell id="w1" value="1. Selecciona productos y confirma el carrito" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="125" y="160" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="w2" value="2. Crea la sesión de pago y envía la solicitud autenticada" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0FA;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="635" y="260" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="w3" value="3. Responde con &lt;b&gt;requestId&lt;/b&gt; y &lt;b&gt;processUrl&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3DE;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="1145" y="360" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="w4" value="4. Guarda el requestId y redirige al usuario a processUrl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0FA;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="635" y="460" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="w5" value="5. Ingresa sus datos y completa el pago en Checkout" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="125" y="560" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="w6" value="6. Procesa la transacción y define el estado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3DE;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="1145" y="660" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="w7" value="7. Consulta el estado o recibe la notificación y actualiza el pedido" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0FA;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="635" y="760" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="we1" value="Datos de compra" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="w1" target="w2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="we2" value="Crear sesión" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="w2" target="w3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="we3" value="Respuesta" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="w3" target="w4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="we4" value="Redirección" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="w4" target="w5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="we5" value="Datos del pago" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="w5" target="w6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="we6" value="Resultado / notificación" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="w6" target="w7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="apigateway" name="API Gateway">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Flujo de pago – API Gateway" style="text;html=1;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#173D35;" parent="1" vertex="1">
+          <mxGeometry x="60" y="20" width="1400" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0" value="USUARIO FINAL" style="swimlane;html=1;horizontal=0;startSize=42;rounded=1;fillColor=#EAF3EF;swimlaneFillColor=#FFFFFF;strokeColor=#8AA39A;fontStyle=1;fontSize=15;align=center;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="60" y="100" width="450" height="800" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" value="COMERCIO / TIENDA" style="swimlane;html=1;horizontal=0;startSize=42;rounded=1;fillColor=#EAF0FA;swimlaneFillColor=#FFFFFF;strokeColor=#8AA39A;fontStyle=1;fontSize=15;align=center;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="570" y="100" width="450" height="800" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" value="PLACETOPAY" style="swimlane;html=1;horizontal=0;startSize=42;rounded=1;fillColor=#FFF3DE;swimlaneFillColor=#FFFFFF;strokeColor=#8AA39A;fontStyle=1;fontSize=15;align=center;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="1080" y="100" width="450" height="800" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="1. Selecciona productos y confirma la compra" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="125" y="135" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="2. Muestra su formulario y recoge los datos del medio de pago" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0FA;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="635" y="225" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="3. Envía &lt;b&gt;information&lt;/b&gt; para consultar datos u opciones requeridas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0FA;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="635" y="315" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="4. Responde con requisitos y, si aplica, bancos disponibles" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3DE;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="1145" y="405" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" value="5. Completa los datos y, si corresponde, selecciona su banco" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="125" y="495" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" value="6. Envía &lt;b&gt;process&lt;/b&gt; con los datos de pago y la opción elegida" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0FA;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="635" y="585" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" value="7. Procesa el pago y devuelve resultado o URL de redirección" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3DE;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="1145" y="675" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" value="8. Si hay redirección, vuelve al comercio; luego se consulta &lt;b&gt;query&lt;/b&gt; para confirmar el estado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF0FA;strokeColor=#55766C;fontSize=13;fontColor=#20332E;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="635" y="765" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ae1" value="Compra" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="a1" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae2" value="Datos" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="a2" target="a3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae3" value="information" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="a3" target="a4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae4" value="Opciones" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="a4" target="a5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae5" value="Datos / selección" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="a5" target="a6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae6" value="process" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="a6" target="a7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae7" value="Respuesta / retorno" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#45645B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="a7" target="a8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
