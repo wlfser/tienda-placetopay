@@ -5,7 +5,6 @@ import java.util.Map;
 import tienda.model.Pedido;
 import tienda.model.Producto;
 
-/** Arma el HTML; no contiene lógica de negocio. */
 public final class Vista {
     private Vista() {}
 
